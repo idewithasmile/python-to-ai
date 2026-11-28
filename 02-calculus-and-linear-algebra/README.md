@@ -58,6 +58,7 @@ By the end of this module, you should be able to:
 | 2026-11-24 | Image Augmentation | [Study guide and notebooks](2026-11-24-image-augmentation/) |
 | 2026-11-26 | Database - SQL (3) | [Study guide and notebooks](2026-11-26-database-sql-3/) |
 | 2026-11-27 | Linear Regression Practice Lab | [Study guide and notebooks](2026-11-27-linear-regression-practice-lab/) |
+| 2026-11-28 | Array 2D and 3D Using Numpy | [Study guide and notebooks](2026-11-28-array-2d-and-3d-using-numpy/) |
 
 ## Milestone Project: Math-for-ML Toolkit
 
