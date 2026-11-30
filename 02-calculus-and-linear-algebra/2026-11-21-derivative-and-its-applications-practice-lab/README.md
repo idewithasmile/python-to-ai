@@ -266,7 +266,7 @@ $$\text{softsign}'(x) = \frac{1}{(1 + |x|)^2}$$
 | **PReLU ($\alpha=0.1$)** | $\max(x, \alpha x)$ | $1$ if $x > 0$ else $\alpha$ | $(-\infty, \infty)$ | $1.0$ for $x > 0$ | No saturation; constant slope |
 | **ELU ($\alpha=0.1$)** | $x$ if $x > 0$ else $\alpha(e^x - 1)$ | $1$ if $x > 0$ else $\alpha e^x$ | $(-\alpha, \infty)$ | $1.0$ for $x > 0$ | Smooth negative saturation |
 | **Softplus** | $\log(1 + e^x)$ | $\sigma(x)$ | $(0, \infty)$ | $1.0$ as $x \to \infty$ | Smooth non-saturating positive |
-| **Softsign** | $\frac{x}{1 + |x|}$ | $\frac{1}{(1 + |x|)^2}$ | $(-1, 1)$ | $1.0$ at $x=0$ | Polynomial tail saturation |
+| **Softsign** | $\frac{x}{1 + \lvert x \rvert}$ | $\frac{1}{(1 + \lvert x \rvert)^2}$ | $(-1, 1)$ | $1.0$ at $x=0$ | Polynomial tail saturation |
 
 ---
 

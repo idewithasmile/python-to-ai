@@ -142,13 +142,13 @@ The choice of loss function $\ell(\hat{y}, y)$ reflects underlying probabilistic
 
 | Property | Mean Squared Error (L2 / MSE) | Mean Absolute Error (L1 / MAE) | Huber Loss (Smooth L1) |
 |---|---|---|---|
-| **Formula $\ell(r)$** | $r^2$ (or $\frac{1}{2}r^2$) | $|r|$ | $\begin{cases} \frac{1}{2}r^2 & |r| \le \delta \\ \delta(|r| - \frac{1}{2}\delta) & |r| > \delta \end{cases}$ |
-| **Derivative $\frac{\partial \ell}{\partial r}$** | $2r$ | $\text{sign}(r)$ for $r \ne 0$ | $\begin{cases} r & |r| \le \delta \\ \delta \cdot \text{sign}(r) & |r| > \delta \end{cases}$ |
+| **Formula $\ell(r)$** | $r^2$ (or $\frac{1}{2}r^2$) | $\lvert r \rvert$ | $\begin{cases} \frac{1}{2}r^2 & \lvert r \rvert \le \delta \\ \delta(\lvert r \rvert - \frac{1}{2}\delta) & \lvert r \rvert > \delta \end{cases}$ |
+| **Derivative $\frac{\partial \ell}{\partial r}$** | $2r$ | $\text{sign}(r)$ for $r \ne 0$ | $\begin{cases} r & \lvert r \rvert \le \delta \\ \delta \cdot \text{sign}(r) & \lvert r \rvert > \delta \end{cases}$ |
 | **Weight Gradient $\frac{\partial \ell}{\partial w}$** | $2 x r$ | $x \cdot \text{sign}(r)$ | $x \cdot \frac{\partial \ell}{\partial r}$ |
 | **Differentiability** | $\mathcal{C}^\infty$ (smooth everywhere) | Non-differentiable at $r = 0$ | $\mathcal{C}^1$ (continuous 1st derivative) |
 | **Outlier Resilience** | Very poor ($r^2$ amplifies large errors) | Strong (linear penalty) | Excellent (hybrid quadratic/linear) |
 | **Optimization Behavior** | Fast convergence near optimum | May oscillate around minimum | Smooth convergence near zero residual |
-| **Probabilistic Prior** | Normal / Gaussian noise: $p(y|x) \sim \mathcal{N}$ | Laplacian noise: $p(y|x) \sim \text{Laplace}$ | Contaminated normal / heavy-tailed |
+| **Probabilistic Prior** | Normal / Gaussian noise: $p(y \mid x) \sim \mathcal{N}$ | Laplacian noise: $p(y \mid x) \sim \text{Laplace}$ | Contaminated normal / heavy-tailed |
 
 ---
 

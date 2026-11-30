@@ -137,7 +137,7 @@ $$\hat{y} = \boldsymbol{\theta}^\top \mathbf{x} = \sum_{j=0}^{3} \theta_j x_j$$
 | Loss | Sample Loss $\ell(\hat{y}, y)$ | Dataset Objective $\mathcal{L}$ | Gradient w.r.t. $\theta_j$ (per sample) |
 | :--- | :--- | :--- | :--- |
 | **MSE ($L_2$)** | $(\hat{y} - y)^2$ | $\frac{1}{N}\sum_{i=1}^{N}(\hat{y}^{(i)} - y^{(i)})^2$ | $2 x_j (\hat{y} - y)$ |
-| **MAE ($L_1$)** | $|\hat{y} - y|$ | $\frac{1}{N}\sum_{i=1}^{N}|\hat{y}^{(i)} - y^{(i)}|$ | $x_j \, \mathrm{sign}(\hat{y} - y)$ (or $0$ at $\hat{y} = y$) |
+| **MAE ($L_1$)** | $\lvert \hat{y} - y \rvert$ | $\frac{1}{N}\sum_{i=1}^{N}\lvert \hat{y}^{(i)} - y^{(i)} \rvert$ | $x_j \, \mathrm{sign}(\hat{y} - y)$ (or $0$ at $\hat{y} = y$) |
 
 Note on the exercise slides: In Problem 3, the slide snippet computing MAE loss in `implement_linear_regression_nsamples` calls `compute_gradient_wi(xi, y, y_hat)` (the MSE gradient $2 x_i (\hat{y}-y)$) and has a variable-name typo (`dl_dw1 / N` instead of `dw1_total / N` in the post-loop update). In Notebook 02, we explicitly fix the accumulator bug (`dw1_total / N`, `dw2_total / N`, `dw3_total / N`, `db_total / N`) and provide the exact MAE subgradient `compute_gradient_mae_wi(xi, y, y_hat) = xi * sign(y_hat - y)` alongside the slide-matching variant so learners can verify both!
 

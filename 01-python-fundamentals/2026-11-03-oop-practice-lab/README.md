@@ -40,11 +40,11 @@ By the end of this session, you should be able to:
 - Formulate the structural differences between object composition (strong lifetime coupling) and object aggregation (weak reference association), identifying when to use each in production architectures.
 - Implement the `Manufacturer` and `Device` aggregation model, verifying that manufacturer components can exist independently and be shared across multiple device instances.
 - Build a hierarchical municipal management system (`Ward`, `Person`, `Student`, `Teacher`, `Doctor`), implementing domain queries, role-specific filters, and mean attribute calculations.
-- Prove mathematically that sorting residents by age in ascending order is equivalent to sorting their Gregorian year of birth ($	ext{YoB}$) in descending order: $	ext{Age} = Y_{	ext{current}} - 	ext{YoB} \implies 	ext{YoB} = Y_{	ext{current}} - 	ext{Age}$.
+- Prove mathematically that sorting residents by age in ascending order is equivalent to sorting their Gregorian year of birth ($\text{YoB}$) in descending order: $\text{Age} = Y_{\text{current}} - \text{YoB} \implies \text{YoB} = Y_{\text{current}} - \text{Age}$.
 - Define the formal Abstract Data Type (ADT) specification for a Bounded Stack, implementing state invariants for `push`, `pop`, `top`, `is_empty`, and `is_full`.
 - Implement robust exception handling for stack overflow (`OverflowError`) and underflow (`IndexError`), verifying zero memory leaks or partial mutations during exceptional states.
 - Define the formal ADT specification for a Bounded Queue, contrasting the algorithmic consequences of naive list-based deletions ($O(N)$ due to element shifting) versus circular array indexing ($O(1)$ pointer arithmetic).
-- Implement a high-performance circular array ring buffer utilizing modulo arithmetic: $	ext{rear} \leftarrow (	ext{rear} + 1) \pmod C$, tracking front and rear pointers in constant time.
+- Implement a high-performance circular array ring buffer utilizing modulo arithmetic: $\text{rear} \leftarrow (\text{rear} + 1) \pmod C$, tracking front and rear pointers in constant time.
 - Connect linear bounded data structures to deep learning systems: formulate an Experience Replay Buffer for Q-learning agents utilizing circular queue mechanics.
 - Implement an autograd computation graph evaluator using stack-based execution tapes for reverse-mode topological differentiation.
 
@@ -130,7 +130,7 @@ class StorageAccount:
 ```
 
 When the Python compiler encounters an attribute prefixed with at least two leading underscores and at most one trailing underscore (e.g., `__balance`), it automatically rewrites the identifier:
-$$	ext{mangled\_name} = 	ext{"\_"} + 	ext{ClassName} + 	ext{"\_\_"} + 	ext{attribute\_name}$$
+$$\text{mangled\_name} = \text{"\_"} + \text{ClassName} + \text{"\_\_"} + \text{attribute\_name}$$
 
 For example, `__balance` defined inside class `StorageAccount` is mangled to `_StorageAccount__balance`. While this identifier can technically still be accessed via its mangled name, the mechanism prevents accidental shadowing or overriding in derived classes and communicates private encapsulation.
 
@@ -365,24 +365,24 @@ Because each derived class conforms to the `Person` interface, the container cla
 
 Exercise 2 requires sorting residents by **age in ascending order**.
 
-Let $Y_{	ext{current}}$ denote the fixed current calendar year, and let $	ext{YoB}_i$ denote the year of birth of individual $i$. The age $A_i$ is given by:
-$$A_i = Y_{	ext{current}} - 	ext{YoB}_i$$
+Let $Y_{\text{current}}$ denote the fixed current calendar year, and let $\text{YoB}_i$ denote the year of birth of individual $i$. The age $A_i$ is given by:
+$$A_i = Y_{\text{current}} - \text{YoB}_i$$
 
 Now, consider two individuals $i$ and $j$ such that individual $i$ is strictly younger than individual $j$:
 $$A_i < A_j$$
 
 Substituting the age formula:
-$$Y_{	ext{current}} - 	ext{YoB}_i < Y_{	ext{current}} - 	ext{YoB}_j$$
+$$Y_{\text{current}} - \text{YoB}_i < Y_{\text{current}} - \text{YoB}_j$$
 
-Subtracting $Y_{	ext{current}}$ from both sides:
-$$-	ext{YoB}_i < -	ext{YoB}_j$$
+Subtracting $Y_{\text{current}}$ from both sides:
+$$-\text{YoB}_i < -\text{YoB}_j$$
 
 Multiplying by $-1$ reverses the inequality:
-$$	ext{YoB}_i > 	ext{YoB}_j$$
+$$\text{YoB}_i > \text{YoB}_j$$
 
-$$	herefore \quad A_i \le A_j \iff 	ext{YoB}_i \ge 	ext{YoB}_j$$
+$$\therefore \quad A_i \le A_j \iff \text{YoB}_i \ge \text{YoB}_j$$
 
-**Theorem:** Sorting a collection of individuals in **ascending order of age** is mathematically identical to sorting them in **descending order of Year of Birth ($	ext{YoB}$)**.
+**Theorem:** Sorting a collection of individuals in **ascending order of age** is mathematically identical to sorting them in **descending order of Year of Birth ($\text{YoB}$)**.
 
 ```python
 def sort_age(self) -> None:
@@ -420,21 +420,22 @@ A **Stack** is a linear data structure governed by the **Last-In, First-Out (LIF
 
 ### 5.1 Formal ADT Specification and State Invariants
 
-Let $S = \langle e_0, e_1, \dots, e_{k-1} angle$ denote a sequence of elements stored in the stack, where $k = |S|$ is the current element count, and $C \in \mathbb{Z}^+$ is the pre-defined maximum capacity ($C \ge 1$).
+Let $S = \langle e_0, e_1, \dots, e_{k-1} 
+angle$ denote a sequence of elements stored in the stack, where $k = |S|$ is the current element count, and $C \in \mathbb{Z}^+$ is the pre-defined maximum capacity ($C \ge 1$).
 
 The Bounded Stack invariant guarantees:
-$$0 \le |S| \le C \quad orall t \ge 0$$
+$$0 \le |S| \le C \quad \forall t \ge 0$$
 
-- **`is_empty()`:** Returns $	ext{True} \iff |S| = 0$.
-- **`is_full()`:** Returns $	ext{True} \iff |S| = C$.
+- **`is_empty()`:** Returns $\text{True} \iff |S| = 0$.
+- **`is_full()`:** Returns $\text{True} \iff |S| = C$.
 - **`push(value)`:**
-  $$	ext{Precondition:} \quad |S| < C$$
-  $$	ext{Postcondition:} \quad S' = \langle e_0, \dots, e_{k-1}, 	ext{value} angle \quad 	ext{and} \quad |S'| = k + 1$$
-  $$	ext{Exception:} \quad 	ext{If } |S| = C, 	ext{ raises } 	exttt{OverflowError} 	ext{ and leaves } S 	ext{ unchanged.}$$
+  $$\text{Precondition:} \quad |S| < C$$
+  $$\text{Postcondition:} \quad S' = \langle e_0, \dots, e_{k-1}, \text{value}  \rangle \quad \text{and} \quad |S'| = k + 1$$
+  $$\text{Exception:} \quad \text{If } |S| = C, \text{ raises } \texttt{OverflowError} \text{ and leaves } S \text{ unchanged.}$$
 - **`pop()`:**
-  $$	ext{Precondition:} \quad |S| > 0$$
-  $$	ext{Postcondition:} \quad S' = \langle e_0, \dots, e_{k-2} angle, \quad |S'| = k - 1, \quad 	ext{returns } e_{k-1}$$
-  $$	ext{Exception:} \quad 	ext{If } |S| = 0, 	ext{ raises } 	exttt{IndexError} 	ext{ (Underflow).}$$
+  $$\text{Precondition:} \quad |S| > 0$$
+  $$\text{Postcondition:} \quad S' = \langle e_0, \dots, e_{k-2}  \rangle, \quad |S'| = k - 1, \quad \text{returns } e_{k-1}$$
+  $$\text{Exception:} \quad \text{If } |S| = 0, \text{ raises } \texttt{IndexError} \text{ (Underflow).}$$
 - **`top()`:** Returns $e_{k-1}$ without mutating $S$. Raises `IndexError` if $|S| = 0$.
 
 ### 5.2 Complexity Analysis
@@ -479,7 +480,7 @@ class NaiveListQueue:
 ```
 
 In Python's CPython implementation, a `list` is a contiguous array of pointers. Deleting element 0 forces the runtime to shift all remaining $N - 1$ elements one memory position to the left via `memmove`:
-$$	ext{Cost of } M 	ext{ dequeue operations} = \sum_{i=1}^M O(i) = O(M^2)$$
+$$\text{Cost of } M \text{ dequeue operations} = \sum_{i=1}^M O(i) = O(M^2)$$
 
 For large queues or real-time streaming buffers, this introduces an unacceptable quadratic bottleneck.
 
@@ -488,10 +489,10 @@ For large queues or real-time streaming buffers, this introduces an unacceptable
 To achieve true $O(1)$ worst-case time for both enqueue and dequeue operations without dynamic memory copies, we implement a **Circular Ring Buffer**:
 - Allocate a fixed-size array of size $C$: `self._buffer = [None] * capacity`.
 - Maintain two index markers: `_front` (index of current head) and `_rear` (index where next element will be written).
-- Maintain an explicit counter: `_count` ($0 \le 	ext{\_count} \le C$).
+- Maintain an explicit counter: `_count` ($0 \le \text{\_count} \le C$).
 - Use modulo arithmetic to wrap indices around array boundaries:
-$$	ext{rear}_{	ext{next}} = (	ext{rear} + 1) \pmod C$$
-$$	ext{front}_{	ext{next}} = (	ext{front} + 1) \pmod C$$
+$$\text{rear}_{\text{next}} = (\text{rear} + 1) \pmod C$$
+$$\text{front}_{\text{next}} = (\text{front} + 1) \pmod C$$
 
 ```text
                  CIRCULAR ARRAY RING BUFFER (Capacity = 4)

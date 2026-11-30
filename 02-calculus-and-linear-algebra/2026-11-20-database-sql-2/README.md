@@ -996,7 +996,7 @@ ORDER BY points DESC;
 | `LEFT JOIN` | Left Outer Join $R \mathbin{\text{⟕}} S$ | All tuples of $R$ + matched $S$ | $S$ attributes set to `NULL` |
 | `RIGHT JOIN` | Right Outer Join $R \mathbin{\text{⟖}} S$ | All tuples of $S$ + matched $R$ | $R$ attributes set to `NULL` |
 | `FULL JOIN` | Full Outer Join $R \mathbin{\text{⟗}} S$ | All tuples from both relations | Missing attributes set to `NULL` |
-| `CROSS JOIN` | Cartesian Product $R \times S$ | $|R| \cdot |S|$ tuples | Every tuple paired unconditionally |
+| `CROSS JOIN` | Cartesian Product $R \times S$ | $\lvert R \rvert \cdot \lvert S \rvert$ tuples | Every tuple paired unconditionally |
 | `UNION` | Set Union $R \cup S$ | Distinct tuples from both queries | Automatically deduplicates |
 | `UNION ALL` | Multiset Union $R \cup_{\text{bag}} S$ | All tuples from both queries | Retains duplicates; $O(N)$ streaming |
 

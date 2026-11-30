@@ -74,7 +74,7 @@ where $(s_0, s_1, s_2)$ are the byte strides of axes `0`, `1`, and `2`.
 
 For a square matrix $A \in \mathbb{R}^{n \times n}$, the **main diagonal** consists of entries where the row index equals the column index ($i = j$). Its sum is the **matrix trace**:
 
-$$\operatorname{tr}(A) = \sum_{i=0}^{n-1} A_{i, i}$$
+$$\mathrm{tr}(A) = \sum_{i=0}^{n-1} A_{i, i}$$
 
 Before summing, verify both **rectangularity** (every row has identical length) and **squareness** ($H = W$):
 

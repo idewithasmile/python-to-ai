@@ -15,7 +15,7 @@ A structured JSON document containing reference parameters, analytical formulas,
 | `pi_series` | `iterations` | `integer` | Number of summation terms | `1000` |
 | `pi_series` | `expected_estimate` | `float` | Computed estimate after $N$ iterations | `3.140592653839794` |
 | `pi_series` | `true_pi` | `float` | High-precision true mathematical value | `3.141592653589793` |
-| `pi_series` | `absolute_error` | `float` | Absolute deviation $|	ext{estimate} - 	ext{true}|$ | `0.0009999997500000845` |
+| `pi_series` | `absolute_error` | `float` | Absolute deviation $\lvert \text{estimate} - \text{true} \rvert$ | `0.0009999997500000845` |
 | `euler_number` | `method` | `string` | Approximation formula type (`limit` or `taylor_series`) | `"taylor_series"` |
 | `euler_number` | `formula` | `string` | Mathematical formula | `"sum(1 / factorial(k) for k in 0..n)"` |
 | `euler_number` | `estimate` | `float` | Computed approximation | `2.7182818011463845` |

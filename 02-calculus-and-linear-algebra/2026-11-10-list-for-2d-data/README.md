@@ -117,7 +117,7 @@ def matrix_shape(matrix: list[list[float]]) -> tuple[int, int]:
 ### 2.2 Diagonals and Column Extraction
 
 For a square matrix $A \in \mathbb{R}^{n \times n}$:
-- **Main diagonal (trace elements):** $A_{i, i}$ for $i = 0, \dots, n - 1$. The trace is $\operatorname{tr}(A) = \sum_{i=0}^{n-1} A_{i, i}$.
+- **Main diagonal (trace elements):** $A_{i, i}$ for $i = 0, \dots, n - 1$. The trace is $\mathrm{tr}(A) = \sum_{i=0}^{n-1} A_{i, i}$.
 - **Anti-diagonal (secondary diagonal):** $A_{i, n - 1 - i}$ for $i = 0, \dots, n - 1$.
 - **Column slice $j$:** `[row[j] for row in matrix]`. Unlike row access `matrix[i]` ($\mathcal{O}(1)$), column extraction requires $\mathcal{O}(H)$ time because column elements are scattered across $H$ separate inner lists.
 

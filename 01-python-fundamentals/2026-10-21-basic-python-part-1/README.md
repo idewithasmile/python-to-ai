@@ -424,7 +424,7 @@ if not items:
 The rectified linear unit is a piecewise function used throughout neural networks:
 
 $$
-\operatorname{ReLU}(x) =
+\mathrm{ReLU}(x) =
 \begin{cases}
 0 & \text{if } x \le 0,\\
 x & \text{if } x > 0.
@@ -865,15 +865,15 @@ print(1e1000)  # inf, overflow
 Softmax turns a vector of scores into a probability distribution:
 
 $$
-\operatorname{softmax}(x_i) = \frac{e^{x_i}}{\sum_{j=1}^{n} e^{x_j}}.
+\mathrm{softmax}(x_i) = \frac{e^{x_i}}{\sum_{j=1}^{n} e^{x_j}}.
 $$
 
 The outputs satisfy
 
 $$
-0 < \operatorname{softmax}(x_i) < 1,
+0 < \mathrm{softmax}(x_i) < 1,
 \qquad
-\sum_{i=1}^{n}\operatorname{softmax}(x_i)=1.
+\sum_{i=1}^{n}\mathrm{softmax}(x_i)=1.
 $$
 
 A naive implementation exponentiates the raw scores:
