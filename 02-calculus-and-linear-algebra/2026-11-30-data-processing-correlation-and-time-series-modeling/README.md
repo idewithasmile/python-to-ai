@@ -81,7 +81,7 @@ Raw pixel intensities are sensitive to illumination shifts, small translations, 
    For a grayscale image $I(x, y)$, discrete spatial derivatives approximate horizontal and vertical intensity changes:
    $$G_x(x, y) = I(x + 1, y) - I(x - 1, y), \qquad G_y(x, y) = I(x, y + 1) - I(x, y - 1)$$
    From these two components, each pixel receives a **gradient magnitude** $M(x, y)$ and **gradient orientation** $\theta(x, y)$:
-   $$M(x, y) = \sqrt{G_x(x, y)^2 + G_y(x, y)^2}, \qquad \theta(x, y) = \operatorname{atan2}\!\big(G_y(x, y),\, G_x(x, y)\big)$$
+   $$M(x, y) = \sqrt{G_x(x, y)^2 + G_y(x, y)^2}, \qquad \theta(x, y) = \mathrm{atan2}\bigl(G_y(x, y),\, G_x(x, y)\bigr)$$
    Pixels are grouped into spatial cells (e.g., $8 \times 8$ pixels), and gradient magnitudes are accumulated into quantized orientation bins (e.g., $9$ bins over $[0^\circ, 180^\circ)$ or $[0^\circ, 360^\circ)$), followed by block-wise $L_2$ normalization for illumination invariance.
 
 2. **Scale-Invariant Feature Transform (SIFT):**
@@ -168,9 +168,9 @@ $$r(\mathbf{y}, \hat{\mathbf{y}}) = \frac{\sum_{i=1}^n (y_i - \bar{y})(\hat{y}_i
 
 Notice the linear-algebraic interpretation: letting $\tilde{\mathbf{y}} = \mathbf{y} - \bar{y}\mathbf{1}$ and $\tilde{\hat{\mathbf{y}}} = \hat{\mathbf{y}} - \bar{\hat{y}}\mathbf{1}$ denote mean-centered vectors, Pearson correlation is the **cosine similarity** between centered vectors:
 
-$$r(\mathbf{y}, \hat{\mathbf{y}}) = \frac{\langle \tilde{\mathbf{y}}, \tilde{\hat{\mathbf{y}}} \rangle}{\|\tilde{\mathbf{y}}\|_2 \, \|\tilde{\hat{\mathbf{y}}}\|_2} = \cos\theta$$
+$$r(\mathbf{y}, \hat{\mathbf{y}}) = \frac{\langle \tilde{\mathbf{y}}, \tilde{\hat{\mathbf{y}}} \rangle}{\Vert\tilde{\mathbf{y}}\Vert_2 \, \Vert\tilde{\hat{\mathbf{y}}}\Vert_2} = \cos\theta$$
 
-When monotonic ordering matters more than linear scale, **Spearman's rank correlation** $\rho$ applies the exact same formula to the rank-transformed vectors $\operatorname{rank}(\mathbf{y})$ and $\operatorname{rank}(\hat{\mathbf{y}})$.
+When monotonic ordering matters more than linear scale, **Spearman's rank correlation** $\rho$ applies the exact same formula to the rank-transformed vectors $\mathrm{rank}(\mathbf{y})$ and $\mathrm{rank}(\hat{\mathbf{y}})$.
 
 ### 3.2 Pointwise Regression Metrics
 
@@ -178,7 +178,7 @@ The reference pipeline (`utils/metrics.py`) complements correlation with three s
 
 | Metric | Formula | Sensitivity |
 | :--- | :--- | :--- |
-| **MAE** | $\frac{1}{n}\sum_{i=1}^n \|y_i - \hat{y}_i\|$ | Uniform linear penalty; robust to isolated outliers |
+| **MAE** | $\frac{1}{n}\sum_{i=1}^n \lvert y_i - \hat{y}_i \rvert$ | Uniform linear penalty; robust to isolated outliers |
 | **MSE** | $\frac{1}{n}\sum_{i=1}^n (y_i - \hat{y}_i)^2$ | Quadratic penalty; heavily weights large forecast errors |
 | **RMSE** | $\sqrt{\frac{1}{n}\sum_{i=1}^n (y_i - \hat{y}_i)^2}$ | Same units as $y$; interpretable standard error magnitude |
 
@@ -188,7 +188,7 @@ A quantitative forecast is evaluated across three complementary criteria:
 
 1. **Correlation ($r$):** Does the continuous prediction track the true magnitude ordering of `LABEL` across timestamps?
 2. **Directional Trend Accuracy (Up/Down Agreement):** Even if pointwise errors are small, does the forecast correctly classify market direction relative to a neutral threshold $\tau$ (e.g., $\tau = 0.5$ for normalized `[0, 1]` targets, or $\Delta y > 0$ for returns)?
-   $$\text{DirAcc} = \frac{1}{n} \sum_{i=1}^n \mathbb{I}\!\big[\operatorname{sign}(\hat{y}_i - \tau) = \operatorname{sign}(y_i - \tau)\big]$$
+   $$\text{DirAcc} = \frac{1}{n} \sum_{i=1}^n \mathbb{I}\bigl[\mathrm{sign}(\hat{y}_i - \tau) = \mathrm{sign}(y_i - \tau)\bigr]$$
 3. **Ensemble Integration Value:** Does the model contribute uncorrelated or complementary signal when combined into an organizational meta-ensemble?
 
 ---
@@ -227,7 +227,7 @@ Three directly measurable candlestick signatures help surface large order flow:
 | **Candle Range** | $\text{Range}_t = \text{HIGH}_t - \text{LOW}_t$ | Total intra-hour price dispersion and volatility expansion |
 | **Close Location Value (CLV)** | $\text{CLV}_t = \frac{2\,\text{CLOSE}_t - \text{HIGH}_t - \text{LOW}_t}{\text{HIGH}_t - \text{LOW}_t + \varepsilon} \in [-1, 1]$ | Where price settled relative to the bar's extremes ($+1$: closed at high; $-1$: closed at low) |
 | **Taker Buy Ratio** | $\text{TBR}_t = \frac{\text{TAKER\_BUY\_BASE\_ASSET\_VOLUME}_t}{\text{VOLUME}_t + \varepsilon} \in [0, 1]$ | Fraction of volume initiated by aggressive market buyers vs. sellers |
-| **Body-to-Range Ratio** | $\text{BTR}_t = \frac{\|\text{CLOSE}_t - \text{OPEN}_t\|}{\text{HIGH}_t - \text{LOW}_t + \varepsilon} \in [0, 1]$ | Directional conviction ($1$: pure trend bar; near $0$: doji / indecision or rejection wick) |
+| **Body-to-Range Ratio** | $\text{BTR}_t = \frac{\lvert \text{CLOSE}_t - \text{OPEN}_t \rvert}{\text{HIGH}_t - \text{LOW}_t + \varepsilon} \in [0, 1]$ | Directional conviction ($1$: pure trend bar; near $0$: doji / indecision or rejection wick) |
 | **Relative Volume Spike** | $\text{RVol}_t = \frac{\text{VOLUME}_t}{\frac{1}{W}\sum_{k=1}^W \text{VOLUME}_{t-k} + \varepsilon}$ | Anomalous participation relative to the trailing $W$-hour baseline |
 
 ---
