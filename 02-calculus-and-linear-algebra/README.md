@@ -61,6 +61,7 @@ By the end of this module, you should be able to:
 | 2026-11-28 | Array 2D and 3D Using Numpy | [Study guide and notebooks](2026-11-28-array-2d-and-3d-using-numpy/) |
 | 2026-11-29 | Vectorization for Linear Regression (Matrix and Numpy - Level 1) | [Study guide and notebooks](2026-11-29-vectorization-for-linear-regression-matrix-and-numpy-level-1/) |
 | 2026-11-30 | Data Processing, Correlation, and Time-Series Modeling | [Study guide and notebooks](2026-11-30-data-processing-correlation-and-time-series-modeling/) |
+| 2026-12-01 | Vectorization for Linear Regression (Matrix and Numpy - Level 2) | [Study guide and notebooks](2026-12-01-vectorization-for-linear-regression-matrix-and-numpy-level-2/) |
 
 ## Milestone Project: Math-for-ML Toolkit
 
