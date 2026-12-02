@@ -1,0 +1,57 @@
+[
+  {
+    "_id": "t01",
+    "tripduration": 350,
+    "birth year": 1992,
+    "usertype": "Subscriber",
+    "start station name": "W 21 St & 6 Ave",
+    "end station name": "E 17 St & Broadway"
+  },
+  {
+    "_id": "t02",
+    "tripduration": 480,
+    "birth year": 1990,
+    "usertype": "Subscriber",
+    "start station name": "Lafayette St & E 8 St",
+    "end station name": "Bleecker St & Crosby St"
+  },
+  {
+    "_id": "t03",
+    "tripduration": 620,
+    "birth year": 1985,
+    "usertype": "Customer",
+    "start station name": "Central Park S & 6 Ave",
+    "end station name": null
+  },
+  {
+    "_id": "t04",
+    "tripduration": 275,
+    "birth year": 1995,
+    "usertype": "Subscriber",
+    "start station name": "Broadway & W 24 St",
+    "end station name": "University Pl & E 14 St"
+  },
+  {
+    "_id": "t05",
+    "tripduration": 390,
+    "birth year": 1989,
+    "usertype": "Customer",
+    "start station name": null,
+    "end station name": "Fulton St & Broadway"
+  },
+  {
+    "_id": "t06",
+    "tripduration": 510,
+    "birth year": 1994,
+    "start station name": "8 Ave & W 31 St",
+    "end station name": "9 Ave & W 22 St"
+  },
+  {
+    "_id": "t07",
+    "tripduration": 310,
+    "birth year": 1987,
+    "usertype": "Subscriber",
+    "start station name": "Lexington Ave & E 24 St",
+    "end station name": "1 Ave & E 16 St"
+  }
+]

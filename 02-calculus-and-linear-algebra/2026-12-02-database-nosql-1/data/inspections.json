@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "56d61033a378eccde8a8354f",
+    "id": "10021-2015-ENFO",
+    "certificate_number": 9278806,
+    "business_name": "ATLIXCO DELI GROCERY INC.",
+    "sector": "Cigarette Retail Dealer - 127",
+    "result": "No Violation Issued",
+    "address": { "city": "RIDGEWOOD", "zip": 11385, "street": "MENAHAN ST" }
+  },
+  {
+    "_id": "56d61033a378eccde8a83550",
+    "id": "10057-2015-ENFO",
+    "certificate_number": 9278901,
+    "business_name": "METRO BUILDERS CORP.",
+    "sector": "Home Improvement Contractor - 100",
+    "result": "Violation Issued",
+    "address": { "city": "BROOKLYN", "zip": 11215, "street": "5TH AVE" }
+  },
+  {
+    "_id": "56d61033a378eccde8a83551",
+    "id": "10089-2015-ENFO",
+    "certificate_number": 9279012,
+    "business_name": "RIDGEWOOD HARDWARE LLC",
+    "sector": "Home Improvement Contractor - 100",
+    "result": "No Violation Issued",
+    "address": { "city": "RIDGEWOOD", "zip": 11385, "street": "FRESH POND RD" }
+  },
+  {
+    "_id": "56d61033a378eccde8a83552",
+    "id": "10112-2015-ENFO",
+    "certificate_number": 9279155,
+    "business_name": "NORTHSIDE RENOVATIONS INC.",
+    "sector": "Home Improvement Contractor - 100",
+    "result": "Violation Issued",
+    "address": { "city": "QUEENS", "zip": 11385, "street": "MYRTLE AVE" }
+  },
+  {
+    "_id": "56d61033a378eccde8a83553",
+    "id": "10145-2015-ENFO",
+    "certificate_number": 9279204,
+    "business_name": "EAST VILLAGE COFFEE CO.",
+    "sector": "Food Service Establishment - 050",
+    "result": "Pass",
+    "address": { "city": "NEW YORK", "zip": 10003, "street": "ST MARKS PL" }
+  }
+]

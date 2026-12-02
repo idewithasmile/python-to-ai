@@ -1,0 +1,53 @@
+[
+  {
+    "_id": 1,
+    "name": "Thai",
+    "age": 20,
+    "mark": 3.0,
+    "likes": ["music", "coding"],
+    "salary": 45000,
+    "hobbies_list": ["music", "reading"],
+    "address": { "city": "Ha Noi", "postcode": "100" }
+  },
+  {
+    "_id": 2,
+    "name": "Anh",
+    "age": 20,
+    "mark": 3.5,
+    "likes": ["sport", "music"],
+    "salary": 50000,
+    "hobbies_list": ["sport", "music"],
+    "address": { "city": "Ha Noi", "postcode": "100" }
+  },
+  {
+    "_id": 3,
+    "name": "Hoa",
+    "age": 21,
+    "mark": 3.8,
+    "likes": [{ "best": "sport" }, "music"],
+    "phone": ["0123", "1235"],
+    "salary": 55000,
+    "hobbies_list": ["travel"]
+  },
+  {
+    "_id": 4,
+    "name": "Minh",
+    "age": 20,
+    "mark": 3.2,
+    "likes": ["chess", "music", "sport"],
+    "salary": 38000,
+    "hobbies_list": ["chess"],
+    "address": { "city": "Da Nang", "postcode": "550" }
+  },
+  {
+    "_id": 5,
+    "name": "Linh",
+    "age": 22,
+    "mark": 3.9,
+    "likes": ["ai", "reading"],
+    "phone": "09876",
+    "salary": 62000,
+    "hobbies_list": ["ai", "painting"],
+    "address": { "city": "Ho Chi Minh", "postcode": "700" }
+  }
+]

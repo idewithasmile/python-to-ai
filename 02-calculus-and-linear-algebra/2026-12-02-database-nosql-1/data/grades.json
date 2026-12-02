@@ -1,0 +1,53 @@
+[
+  {
+    "_id": "56d5f7eb604eb380b0d8d8e0",
+    "student_id": 1,
+    "scores": [
+      { "type": "exam", "score": 90.8264171922822 },
+      { "type": "quiz", "score": 51.77230177525646 },
+      { "type": "homework", "score": 68.97104926017997 },
+      { "type": "homework", "score": 2.8270734687576238 }
+    ],
+    "class_id": 302
+  },
+  {
+    "_id": "56d5f7eb604eb380b0d8d8e1",
+    "student_id": 2,
+    "scores": [
+      { "type": "exam", "score": 64.5 },
+      { "type": "quiz", "score": 91.2 },
+      { "type": "homework", "score": 77.0 }
+    ],
+    "class_id": 302
+  },
+  {
+    "_id": "56d5f7eb604eb380b0d8d8e2",
+    "student_id": 3,
+    "scores": [
+      { "type": "exam", "score": 84.3 },
+      { "type": "quiz", "score": 78.4 },
+      { "type": "homework", "score": 88.1 }
+    ],
+    "class_id": 305
+  },
+  {
+    "_id": "56d5f7eb604eb380b0d8d8e3",
+    "student_id": 4,
+    "scores": [
+      { "type": "exam", "score": 72.0 },
+      { "type": "quiz", "score": 65.5 },
+      { "type": "homework", "score": 95.0 }
+    ],
+    "class_id": 305
+  },
+  {
+    "_id": "56d5f7eb604eb380b0d8d8e4",
+    "student_id": 5,
+    "scores": [
+      { "type": "exam", "score": 96.4 },
+      { "type": "quiz", "score": 89.0 },
+      { "type": "homework", "score": 92.5 }
+    ],
+    "class_id": 401
+  }
+]

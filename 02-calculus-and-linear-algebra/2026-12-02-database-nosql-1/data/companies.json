@@ -1,0 +1,137 @@
+[
+  {
+    "_id": "c01",
+    "name": "Siemens",
+    "category_code": "hardware",
+    "number_of_employees": 405000,
+    "founded_year": 1847,
+    "homepage_url": "https://www.siemens.com",
+    "ipo": { "valuation_amount": 120000000000 },
+    "funding_rounds": []
+  },
+  {
+    "_id": "c02",
+    "name": "IBM",
+    "category_code": "enterprise",
+    "number_of_employees": 388000,
+    "founded_year": 1911,
+    "homepage_url": "https://www.ibm.com",
+    "ipo": { "valuation_amount": 150000000000 },
+    "funding_rounds": []
+  },
+  {
+    "_id": "c03",
+    "name": "Microsoft",
+    "category_code": "software",
+    "number_of_employees": 221000,
+    "founded_year": 1975,
+    "homepage_url": "https://www.microsoft.com",
+    "ipo": { "valuation_amount": 2500000000000 },
+    "funding_rounds": [{ "round_code": "seed", "raised_amount": 1000000 }]
+  },
+  {
+    "_id": "c04",
+    "name": "Alphabet",
+    "category_code": "search",
+    "number_of_employees": 182000,
+    "founded_year": 1998,
+    "homepage_url": "https://abc.xyz",
+    "ipo": { "valuation_amount": 1700000000000 },
+    "funding_rounds": [{ "round_code": "a", "raised_amount": 25000000 }]
+  },
+  {
+    "_id": "c05",
+    "name": "Oracle",
+    "category_code": "software",
+    "number_of_employees": 143000,
+    "founded_year": 1977,
+    "homepage_url": "https://www.oracle.com",
+    "ipo": { "valuation_amount": 300000000000 },
+    "funding_rounds": []
+  },
+  {
+    "_id": "c06",
+    "name": "Sony",
+    "category_code": "hardware",
+    "number_of_employees": 113000,
+    "founded_year": 1946,
+    "homepage_url": "https://www.sony.com",
+    "ipo": { "valuation_amount": 110000000000 }
+  },
+  {
+    "_id": "c07",
+    "name": "SAP",
+    "category_code": "enterprise",
+    "number_of_employees": 107000,
+    "founded_year": 1972,
+    "homepage_url": "https://www.sap.com",
+    "ipo": { "valuation_amount": 180000000000 },
+    "funding_rounds": []
+  },
+  {
+    "_id": "c08",
+    "name": "Salesforce",
+    "category_code": "enterprise",
+    "number_of_employees": 73000,
+    "founded_year": 1999,
+    "homepage_url": "https://www.salesforce.com",
+    "ipo": { "valuation_amount": 220000000000 },
+    "funding_rounds": [{ "round_code": "a", "raised_amount": 5000000 }]
+  },
+  {
+    "_id": "c09",
+    "name": "Adobe",
+    "category_code": "software",
+    "number_of_employees": 29000,
+    "founded_year": 1982,
+    "homepage_url": "https://www.adobe.com",
+    "ipo": { "valuation_amount": 210000000000 },
+    "funding_rounds": [{ "round_code": "a", "raised_amount": 2500000 }]
+  },
+  {
+    "_id": "c10",
+    "name": "MongoDB Inc.",
+    "category_code": "software",
+    "number_of_employees": 4800,
+    "founded_year": 2007,
+    "homepage_url": "https://www.mongodb.com",
+    "ipo": { "valuation_amount": 25000000000 },
+    "funding_rounds": [{ "round_code": "series-f", "raised_amount": 80000000 }]
+  },
+  {
+    "_id": "c11",
+    "name": "Databricks",
+    "category_code": "analytics",
+    "number_of_employees": 6000,
+    "founded_year": 2013,
+    "homepage_url": "https://www.databricks.com",
+    "funding_rounds": [{ "round_code": "series-i", "raised_amount": 500000000 }]
+  },
+  {
+    "_id": "c12",
+    "name": "Stealth AI Labs",
+    "category_code": "ai",
+    "number_of_employees": 42,
+    "founded_year": 2022,
+    "homepage_url": null,
+    "funding_rounds": [{ "round_code": "seed", "raised_amount": 4000000 }]
+  },
+  {
+    "_id": "c13",
+    "name": "Neo4j",
+    "category_code": "database",
+    "number_of_employees": 950,
+    "founded_year": 2007,
+    "homepage_url": "https://neo4j.com",
+    "funding_rounds": [{ "round_code": "series-f", "raised_amount": 325000000 }]
+  },
+  {
+    "_id": "c14",
+    "name": "Redis Ltd.",
+    "category_code": "database",
+    "number_of_employees": 1100,
+    "founded_year": 2011,
+    "homepage_url": "https://redis.io",
+    "funding_rounds": [{ "round_code": "series-g", "raised_amount": 110000000 }]
+  }
+]

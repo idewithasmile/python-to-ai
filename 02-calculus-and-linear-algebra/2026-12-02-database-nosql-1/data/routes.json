@@ -1,0 +1,37 @@
+[
+  {
+    "_id": "56e9b39c732b6122f8787c2d",
+    "src_airport": "PKN",
+    "dst_airport": "PKN",
+    "airplane": "AT7",
+    "airline": "Trigana Air"
+  },
+  {
+    "_id": "56e9b39c732b6122f8787c2e",
+    "src_airport": "HAN",
+    "dst_airport": "SGN",
+    "airplane": "321",
+    "airline": "Vietnam Airlines"
+  },
+  {
+    "_id": "56e9b39c732b6122f8787c2f",
+    "src_airport": "SFO",
+    "dst_airport": "JFK",
+    "airplane": "738",
+    "airline": "Delta Air Lines"
+  },
+  {
+    "_id": "56e9b39c732b6122f8787c30",
+    "src_airport": "DAD",
+    "dst_airport": "DAD",
+    "airplane": "AT7",
+    "airline": "Local Charter"
+  },
+  {
+    "_id": "56e9b39c732b6122f8787c31",
+    "src_airport": "NRT",
+    "dst_airport": "ICN",
+    "airplane": "789",
+    "airline": "All Nippon Airways"
+  }
+]

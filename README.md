@@ -161,6 +161,8 @@ The dates below are review checkpoints, not a race. If a week slips, use the nex
 
 - [x] **2026-12-01 · Vectorization for Linear Regression (Matrix and Numpy - Level 2)** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-01-vectorization-for-linear-regression-matrix-and-numpy-level-2/)
 
+- [x] **2026-12-02 · Database - NoSQL (1)** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-02-database-nosql-1/)
+
 - [ ] **Module complete** — all weekly labs and the milestone are finished.
 - [ ] **Week 05** · Nov 30–Dec 6, 2026 — NumPy arrays, broadcasting, vectorization, and numerical stability. *Output:* NumPy warm-up.
 - [ ] **Week 06** · Dec 7–13, 2026 — Derivatives, gradients, the chain rule, and gradient descent from scratch. *Output:* optimization notebook.
