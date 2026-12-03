@@ -63,6 +63,8 @@ By the end of this module, you should be able to:
 | 2026-11-30 | Data Processing, Correlation, and Time-Series Modeling | [Study guide and notebooks](2026-11-30-data-processing-correlation-and-time-series-modeling/) |
 | 2026-12-01 | Vectorization for Linear Regression (Matrix and Numpy - Level 2) | [Study guide and notebooks](2026-12-01-vectorization-for-linear-regression-matrix-and-numpy-level-2/) |
 | 2026-12-02 | Database - NoSQL (1) | [Study guide and notebooks](2026-12-02-database-nosql-1/) |
+| 2026-12-03 | Vectorized Linear Regression Practice Lab | [Study guide and notebooks](2026-12-03-vectorized-linear-regression-practice-lab/) |
+| 2026-12-03 | Vectorized Linear Regression Practice Lab | [Study guide and notebooks](2026-12-03-vectorized-linear-regression-practice-lab/) |
 
 ## Milestone Project: Math-for-ML Toolkit
 
