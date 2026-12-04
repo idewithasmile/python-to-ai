@@ -165,7 +165,7 @@ The dates below are review checkpoints, not a race. If a week slips, use the nex
 
 - [x] **2026-12-03 · Vectorized Linear Regression Practice Lab** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-03-vectorized-linear-regression-practice-lab/)
 
-- [x] **2026-12-03 · Vectorized Linear Regression Practice Lab** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-03-vectorized-linear-regression-practice-lab/)
+- [x] **2026-12-04 · Basic Numpy** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-04-basic-numpy/)
 
 - [ ] **Module complete** — all weekly labs and the milestone are finished.
 - [ ] **Week 05** · Nov 30–Dec 6, 2026 — NumPy arrays, broadcasting, vectorization, and numerical stability. *Output:* NumPy warm-up.
