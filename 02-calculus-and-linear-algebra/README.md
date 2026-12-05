@@ -65,6 +65,7 @@ By the end of this module, you should be able to:
 | 2026-12-02 | Database - NoSQL (1) | [Study guide and notebooks](2026-12-02-database-nosql-1/) |
 | 2026-12-03 | Vectorized Linear Regression Practice Lab | [Study guide and notebooks](2026-12-03-vectorized-linear-regression-practice-lab/) |
 | 2026-12-04 | Basic Numpy | [Study guide and notebooks](2026-12-04-basic-numpy/) |
+| 2026-12-05 | Basic Linear Algebra and its Applications | [Study guide and notebooks](2026-12-05-basic-linear-algebra-and-applications/) |
 
 ## Milestone Project: Math-for-ML Toolkit
 
