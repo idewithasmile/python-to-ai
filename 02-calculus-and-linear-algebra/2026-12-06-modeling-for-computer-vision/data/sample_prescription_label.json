@@ -1,0 +1,26 @@
+[
+  {
+    "id": 0,
+    "text": "DON THUOC",
+    "label": "other",
+    "box": [120, 40, 340, 82]
+  },
+  {
+    "id": 1,
+    "text": "Paracetamol 500mg",
+    "label": "drugname",
+    "box": [80, 150, 390, 190]
+  },
+  {
+    "id": 2,
+    "text": "SL: 20 vien",
+    "label": "quantity",
+    "box": [420, 150, 560, 190]
+  },
+  {
+    "id": 3,
+    "text": "Ngay uong 2 lan, moi lan 1 vien",
+    "label": "usage",
+    "box": [80, 200, 510, 238]
+  }
+]

@@ -169,6 +169,8 @@ The dates below are review checkpoints, not a race. If a week slips, use the nex
 
 - [x] **2026-12-05 · Basic Linear Algebra and its Applications** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-05-basic-linear-algebra-and-applications/)
 
+- [x] **2026-12-06 · Modeling for Computer Vision** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-06-modeling-for-computer-vision/)
+
 - [ ] **Module complete** — all weekly labs and the milestone are finished.
 - [ ] **Week 05** · Nov 30–Dec 6, 2026 — NumPy arrays, broadcasting, vectorization, and numerical stability. *Output:* NumPy warm-up.
 - [ ] **Week 06** · Dec 7–13, 2026 — Derivatives, gradients, the chain rule, and gradient descent from scratch. *Output:* optimization notebook.
