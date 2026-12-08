@@ -1,0 +1,222 @@
+[
+  {
+    "_id": "5c8eccc1caa187d17ca6ed16",
+    "city": "ALPINE",
+    "zip": "35014",
+    "loc": {
+      "y": 33.331165,
+      "x": 86.208934
+    },
+    "pop": 3062,
+    "state": "AL"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6ed17",
+    "city": "BESSEMER",
+    "zip": "35020",
+    "loc": {
+      "y": 33.409002,
+      "x": 86.947547
+    },
+    "pop": 40549,
+    "state": "AL"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6ed18",
+    "city": "ACMAR",
+    "zip": "35004",
+    "loc": {
+      "y": 33.584132,
+      "x": 86.51557
+    },
+    "pop": 6055,
+    "state": "AL"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6ed19",
+    "city": "BAILEYTON",
+    "zip": "35019",
+    "loc": {
+      "y": 34.268298,
+      "x": 86.621299
+    },
+    "pop": 1781,
+    "state": "AL"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6ed1a",
+    "city": "HUEYTOWN",
+    "zip": "35023",
+    "loc": {
+      "y": 33.414625,
+      "x": 86.999607
+    },
+    "pop": 39677,
+    "state": "AL"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6ed1b",
+    "city": "BLOUNTSVILLE",
+    "zip": "35031",
+    "loc": {
+      "y": 34.092937,
+      "x": 86.568628
+    },
+    "pop": 9058,
+    "state": "AL"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6ed1c",
+    "city": "BRIERFIELD",
+    "zip": "35035",
+    "loc": {
+      "y": 33.042747,
+      "x": 86.951672
+    },
+    "pop": 1282,
+    "state": "AL"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6ed1d",
+    "city": "BREMEN",
+    "zip": "35033",
+    "loc": {
+      "y": 33.973664,
+      "x": 87.004281
+    },
+    "pop": 3448,
+    "state": "AL"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6ed1e",
+    "city": "ADGER",
+    "zip": "35006",
+    "loc": {
+      "y": 33.434277,
+      "x": 87.167455
+    },
+    "pop": 3205,
+    "state": "AL"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6ed1f",
+    "city": "ADAMSVILLE",
+    "zip": "35005",
+    "loc": {
+      "y": 33.588437,
+      "x": 86.959727
+    },
+    "pop": 10616,
+    "state": "AL"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6edac",
+    "city": "HOUSTON",
+    "zip": "35572",
+    "loc": {
+      "y": 34.118042,
+      "x": 87.26183
+    },
+    "pop": 429,
+    "state": "AL"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6f1d1",
+    "city": "HOUSTON",
+    "zip": "72070",
+    "loc": {
+      "y": 35.036209,
+      "x": 92.691319
+    },
+    "pop": 642,
+    "state": "AR"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca6fc23",
+    "city": "HOUSTON",
+    "zip": "19954",
+    "loc": {
+      "y": 38.91143,
+      "x": 75.506354
+    },
+    "pop": 1776,
+    "state": "DE"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca72028",
+    "city": "HOUSTON",
+    "zip": "55943",
+    "loc": {
+      "y": 43.792904,
+      "x": 91.562565
+    },
+    "pop": 3337,
+    "state": "MN"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca722a7",
+    "city": "HOUSTON",
+    "zip": "38851",
+    "loc": {
+      "y": 33.902554,
+      "x": 88.967005
+    },
+    "pop": 8781,
+    "state": "MS"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca74fc3",
+    "city": "HOUSTON",
+    "zip": "77009",
+    "loc": {
+      "y": 29.793558,
+      "x": 95.367481
+    },
+    "pop": 42521,
+    "state": "TX"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca74fcb",
+    "city": "HOUSTON",
+    "zip": "77015",
+    "loc": {
+      "y": 29.785287,
+      "x": 95.185189
+    },
+    "pop": 42008,
+    "state": "TX"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca74fe0",
+    "city": "HOUSTON",
+    "zip": "77036",
+    "loc": {
+      "y": 29.698447,
+      "x": 95.540464
+    },
+    "pop": 55414,
+    "state": "TX"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca75005",
+    "city": "HOUSTON",
+    "zip": "77072",
+    "loc": {
+      "y": 29.699026,
+      "x": 95.586155
+    },
+    "pop": 41808,
+    "state": "TX"
+  },
+  {
+    "_id": "5c8eccc1caa187d17ca75011",
+    "city": "HOUSTON",
+    "zip": "77084",
+    "loc": {
+      "y": 29.844022,
+      "x": 95.662329
+    },
+    "pop": 45204,
+    "state": "TX"
+  }
+]

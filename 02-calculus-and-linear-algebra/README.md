@@ -68,6 +68,7 @@ By the end of this module, you should be able to:
 | 2026-12-05 | Basic Linear Algebra and its Applications | [Study guide and notebooks](2026-12-05-basic-linear-algebra-and-applications/) |
 | 2026-12-06 | Modeling for Computer Vision | [Study guide and notebooks](2026-12-06-modeling-for-computer-vision/) |
 | 2026-12-07 | Cosine similarity and Decomposition | [Study guide and notebooks](2026-12-07-cosine-similarity-and-decomposition/) |
+| 2026-12-08 | Database - NoSQL (2) | [Study guide and notebooks](2026-12-08-database-nosql-2/) |
 
 ## Milestone Project: Math-for-ML Toolkit
 

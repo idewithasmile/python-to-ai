@@ -1,0 +1,542 @@
+[
+  {
+    "_id": "572bb8222b288919b68abf5a",
+    "tripduration": 379,
+    "start station id": 476,
+    "start station name": "E 31 St & 3 Ave",
+    "end station id": 498,
+    "end station name": "Broadway & W 32 St",
+    "bikeid": 17827,
+    "usertype": "Subscriber",
+    "birth year": 1969,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.97966069,
+        40.74394314
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98808416,
+        40.74854862
+      ]
+    },
+    "start time": "2016-01-01T00:00:45Z",
+    "stop time": "2016-01-01T00:07:04Z"
+  },
+  {
+    "_id": "572bb8222b288919b68abf5b",
+    "tripduration": 889,
+    "start station id": 268,
+    "start station name": "Howard St & Centre St",
+    "end station id": 3002,
+    "end station name": "South End Ave & Liberty St",
+    "bikeid": 22794,
+    "usertype": "Subscriber",
+    "birth year": 1961,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.99973337,
+        40.71910537
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -74.015756,
+        40.711512
+      ]
+    },
+    "start time": "2016-01-01T00:01:06Z",
+    "stop time": "2016-01-01T00:15:56Z"
+  },
+  {
+    "_id": "572bb8222b288919b68abf5c",
+    "tripduration": 589,
+    "start station id": 489,
+    "start station name": "10 Ave & W 28 St",
+    "end station id": 284,
+    "end station name": "Greenwich Ave & 8 Ave",
+    "bikeid": 21997,
+    "usertype": "Subscriber",
+    "birth year": 1982,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -74.00176802,
+        40.75066386
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -74.0026376103,
+        40.7390169121
+      ]
+    },
+    "start time": "2016-01-01T00:00:48Z",
+    "stop time": "2016-01-01T00:10:37Z"
+  },
+  {
+    "_id": "572bb8222b288919b68abf5d",
+    "tripduration": 923,
+    "start station id": 268,
+    "start station name": "Howard St & Centre St",
+    "end station id": 3002,
+    "end station name": "South End Ave & Liberty St",
+    "bikeid": 22285,
+    "usertype": "Subscriber",
+    "birth year": 1958,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.99973337,
+        40.71910537
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -74.015756,
+        40.711512
+      ]
+    },
+    "start time": "2016-01-01T00:00:41Z",
+    "stop time": "2016-01-01T00:16:04Z"
+  },
+  {
+    "_id": "572bb8222b288919b68abf5e",
+    "tripduration": 332,
+    "start station id": 3104,
+    "start station name": "Kent Ave & N 7 St",
+    "end station id": 389,
+    "end station name": "Broadway & Berry St",
+    "bikeid": 15788,
+    "usertype": "Subscriber",
+    "birth year": 1984,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.96150225,
+        40.72057658
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.96525063,
+        40.71044554
+      ]
+    },
+    "start time": "2016-01-01T00:01:19Z",
+    "stop time": "2016-01-01T00:06:51Z"
+  },
+  {
+    "_id": "572bb8222b288919b68abf5f",
+    "tripduration": 2321,
+    "start station id": 3167,
+    "start station name": "Amsterdam Ave & W 73 St",
+    "end station id": 3164,
+    "end station name": "Columbus Ave & W 72 St",
+    "bikeid": 24183,
+    "usertype": "Subscriber",
+    "birth year": 1963,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98093044757842,
+        40.77966809007312
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.97898475,
+        40.7770575
+      ]
+    },
+    "start time": "2016-01-01T00:01:27Z",
+    "stop time": "2016-01-01T00:40:08Z"
+  },
+  {
+    "_id": "572bb8222b288919b68abf60",
+    "tripduration": 694,
+    "start station id": 268,
+    "start station name": "Howard St & Centre St",
+    "end station id": 497,
+    "end station name": "E 17 St & Broadway",
+    "bikeid": 15747,
+    "usertype": "Subscriber",
+    "birth year": 1996,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.99973337,
+        40.71910537
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.99009296,
+        40.73704984
+      ]
+    },
+    "start time": "2016-01-01T00:02:18Z",
+    "stop time": "2016-01-01T00:13:53Z"
+  },
+  {
+    "_id": "572bb8222b288919b68abf61",
+    "tripduration": 1376,
+    "start station id": 527,
+    "start station name": "E 33 St & 2 Ave",
+    "end station id": 259,
+    "end station name": "South St & Whitehall St",
+    "bikeid": 23933,
+    "usertype": "Subscriber",
+    "birth year": 1963,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.976056,
+        40.744023
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -74.01234218,
+        40.70122128
+      ]
+    },
+    "start time": "2016-01-01T00:03:12Z",
+    "stop time": "2016-01-01T00:26:09Z"
+  },
+  {
+    "_id": "572bb8222b288919b68abf62",
+    "tripduration": 1480,
+    "start station id": 2006,
+    "start station name": "Central Park S & 6 Ave",
+    "end station id": 2006,
+    "end station name": "Central Park S & 6 Ave",
+    "bikeid": 14562,
+    "usertype": "Subscriber",
+    "birth year": 1952,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.97634151,
+        40.76590936
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.97634151,
+        40.76590936
+      ]
+    },
+    "start time": "2016-01-01T00:01:12Z",
+    "stop time": "2016-01-01T00:25:52Z"
+  },
+  {
+    "_id": "572bb8222b288919b68abf64",
+    "tripduration": 1770,
+    "start station id": 3226,
+    "start station name": "W 82 St & Central Park West",
+    "end station id": 509,
+    "end station name": "9 Ave & W 22 St",
+    "bikeid": 22541,
+    "usertype": "Subscriber",
+    "birth year": 1970,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.97137,
+        40.78275
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -74.00197139,
+        40.7454973
+      ]
+    },
+    "start time": "2016-01-01T00:04:43Z",
+    "stop time": "2016-01-01T00:34:14Z"
+  },
+  {
+    "_id": "572bb8222b288919b68abf69",
+    "tripduration": 1245,
+    "start station id": 442,
+    "start station name": "W 27 St & 7 Ave",
+    "end station id": 545,
+    "end station name": "E 23 St & 1 Ave",
+    "bikeid": 24071,
+    "usertype": "Subscriber",
+    "birth year": 1970,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.993915,
+        40.746647
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.97809472,
+        40.736502
+      ]
+    },
+    "start time": "2016-01-01T00:08:17Z",
+    "stop time": "2016-01-01T00:29:03Z"
+  },
+  {
+    "_id": "572bb8222b288919b68abfcc",
+    "tripduration": 89,
+    "start station id": 483,
+    "start station name": "E 12 St & 3 Ave",
+    "end station id": 237,
+    "end station name": "E 11 St & 2 Ave",
+    "bikeid": 19374,
+    "usertype": "Subscriber",
+    "birth year": 1971,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98889957,
+        40.73223272
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98672378,
+        40.73047309
+      ]
+    },
+    "start time": "2016-01-01T00:28:07Z",
+    "stop time": "2016-01-01T00:29:36Z"
+  },
+  {
+    "_id": "572bb8222b288919b68ac07c",
+    "tripduration": 326222,
+    "start station id": 391,
+    "start station name": "Clark St & Henry St",
+    "end station id": 310,
+    "end station name": "State St & Smith St",
+    "bikeid": 18591,
+    "usertype": "Subscriber",
+    "birth year": 1979,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.99344559,
+        40.69760127
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98912867,
+        40.68926942
+      ]
+    },
+    "start time": "2016-01-01T00:58:20Z",
+    "stop time": "2016-01-04T19:35:23Z"
+  },
+  {
+    "_id": "572bb8222b288919b68ac0c4",
+    "tripduration": 11334,
+    "start station id": 479,
+    "start station name": "9 Ave & W 45 St",
+    "end station id": 267,
+    "end station name": "Broadway & W 36 St",
+    "bikeid": 16177,
+    "usertype": "Customer",
+    "birth year": "",
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9912551,
+        40.76019252
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98765428,
+        40.75097711
+      ]
+    },
+    "start time": "2016-01-01T01:09:38Z",
+    "stop time": "2016-01-01T04:18:33Z"
+  },
+  {
+    "_id": "572bb8222b288919b68ac0ca",
+    "tripduration": 11297,
+    "start station id": 479,
+    "start station name": "9 Ave & W 45 St",
+    "end station id": 267,
+    "end station name": "Broadway & W 36 St",
+    "bikeid": 20149,
+    "usertype": "Customer",
+    "birth year": "",
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9912551,
+        40.76019252
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98765428,
+        40.75097711
+      ]
+    },
+    "start time": "2016-01-01T01:10:00Z",
+    "stop time": "2016-01-01T04:18:17Z"
+  },
+  {
+    "_id": "572bb8222b288919b68ac0cc",
+    "tripduration": 79,
+    "start station id": 395,
+    "start station name": "Bond St & Schermerhorn St",
+    "end station id": 395,
+    "end station name": "Bond St & Schermerhorn St",
+    "bikeid": 24277,
+    "usertype": "Subscriber",
+    "birth year": 1986,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98410637,
+        40.68807003
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98410637,
+        40.68807003
+      ]
+    },
+    "start time": "2016-01-01T01:10:26Z",
+    "stop time": "2016-01-01T01:11:46Z"
+  },
+  {
+    "_id": "572bb8222b288919b68ac0d3",
+    "tripduration": 11960,
+    "start station id": 529,
+    "start station name": "W 42 St & 8 Ave",
+    "end station id": 486,
+    "end station name": "Broadway & W 29 St",
+    "bikeid": 23826,
+    "usertype": "Customer",
+    "birth year": "",
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.99098507,
+        40.7575699
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98855723,
+        40.7462009
+      ]
+    },
+    "start time": "2016-01-01T01:11:43Z",
+    "stop time": "2016-01-01T04:31:04Z"
+  },
+  {
+    "_id": "572bb8222b288919b68ac0d4",
+    "tripduration": 83,
+    "start station id": 3119,
+    "start station name": "Vernon Blvd & 50 Ave",
+    "end station id": 3122,
+    "end station name": "48 Ave & 5 St",
+    "bikeid": 24257,
+    "usertype": "Subscriber",
+    "birth year": 1990,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.95411749,
+        40.74232744
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9558732509613,
+        40.744363287066875
+      ]
+    },
+    "start time": "2016-01-01T01:11:29Z",
+    "stop time": "2016-01-01T01:12:53Z"
+  },
+  {
+    "_id": "572bb8222b288919b68ac1eb",
+    "tripduration": 85,
+    "start station id": 307,
+    "start station name": "Canal St & Rutgers St",
+    "end station id": 340,
+    "end station name": "Madison St & Clinton St",
+    "bikeid": 18713,
+    "usertype": "Subscriber",
+    "birth year": 1992,
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98990025,
+        40.71427487
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.98776323,
+        40.71269042
+      ]
+    },
+    "start time": "2016-01-01T01:58:21Z",
+    "stop time": "2016-01-01T01:59:47Z"
+  },
+  {
+    "_id": "572bb8232b288919b68b0f0d",
+    "tripduration": 279620,
+    "start station id": 3165,
+    "start station name": "Central Park West & W 72 St",
+    "end station id": 3019,
+    "end station name": "NYCBS Depot - DEL",
+    "bikeid": 17547,
+    "usertype": "Customer",
+    "birth year": "",
+    "start station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.9762057363987,
+        40.77579376683666
+      ]
+    },
+    "end station location": {
+      "type": "Point",
+      "coordinates": [
+        -73.981933,
+        40.716633
+      ]
+    },
+    "start time": "2016-01-02T16:07:26Z",
+    "stop time": "2016-01-05T21:47:46Z"
+  }
+]
