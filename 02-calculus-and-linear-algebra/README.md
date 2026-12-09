@@ -69,6 +69,7 @@ By the end of this module, you should be able to:
 | 2026-12-06 | Modeling for Computer Vision | [Study guide and notebooks](2026-12-06-modeling-for-computer-vision/) |
 | 2026-12-07 | Cosine similarity and Decomposition | [Study guide and notebooks](2026-12-07-cosine-similarity-and-decomposition/) |
 | 2026-12-08 | Database - NoSQL (2) | [Study guide and notebooks](2026-12-08-database-nosql-2/) |
+| 2026-12-09 | Cosine Similarity, Background Subtraction, and K-Fold CV Practice Lab | [Study guide and notebooks](2026-12-09-cosine-similarity-background-subtraction-and-k-fold-cv-practice-lab/) |
 
 ## Milestone Project: Math-for-ML Toolkit
 
