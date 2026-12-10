@@ -177,6 +177,8 @@ The dates below are review checkpoints, not a race. If a week slips, use the nex
 
 - [x] **2026-12-09 · Cosine Similarity, Background Subtraction, and K-Fold CV Practice Lab** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-09-cosine-similarity-background-subtraction-and-k-fold-cv-practice-lab/)
 
+- [x] **2026-12-10 · Diamond Price Forecasting** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-10-diamond-price-forecasting/)
+
 - [ ] **Module complete** — all weekly labs and the milestone are finished.
 - [ ] **Week 05** · Nov 30–Dec 6, 2026 — NumPy arrays, broadcasting, vectorization, and numerical stability. *Output:* NumPy warm-up.
 - [ ] **Week 06** · Dec 7–13, 2026 — Derivatives, gradients, the chain rule, and gradient descent from scratch. *Output:* optimization notebook.
