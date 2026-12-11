@@ -30,9 +30,9 @@ gh repo edit idewithasmile/python-to-ai `
 The workflow [`.github/workflows/pages.yml`](../.github/workflows/pages.yml) builds [`scripts/build_site.py`](../scripts/build_site.py) into static HTML with:
 
 - Unique `<title>`, `<meta name="description">`, `<meta name="keywords">`, and `<link rel="canonical">` per page.
-- Open Graph (`og:*`) and Twitter Card (`twitter:*`) metadata.
+- Open Graph (`og:*`, including `og:image:alt`) and Twitter Card (`twitter:*`, including `twitter:image:alt`) metadata.
 - JSON-LD `schema.org` structured data (`Course`, `WebSite`, `FAQPage`, `TechArticle`, and `BreadcrumbList`).
-- Automatically generated `sitemap.xml` and `robots.txt`.
+- Automatically generated `sitemap.xml`, `robots.txt`, and `llms.txt` (for AI/LLM crawler discoverability).
 
 After pushing to `main`:
 

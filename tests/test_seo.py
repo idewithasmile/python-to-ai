@@ -51,6 +51,7 @@ class SeoMetadataTest(unittest.TestCase):
             self.assertTrue((out / "index.html").is_file())
             self.assertTrue((out / "robots.txt").is_file())
             self.assertTrue((out / "sitemap.xml").is_file())
+            self.assertTrue((out / "llms.txt").is_file())
             self.assertTrue((out / ".nojekyll").is_file())
             self.assertTrue((out / "assets" / "social-preview.png").is_file())
             verification = out / "googleee41da0f126d3fe3.html"
@@ -72,14 +73,22 @@ class SeoMetadataTest(unittest.TestCase):
             ]
             self.assertEqual(len(locs), len(pages))
 
+            llms_txt = (out / "llms.txt").read_text(encoding="utf-8")
+            self.assertIn("# python-to-ai", llms_txt)
+            self.assertIn("## Modules", llms_txt)
+            self.assertIn("## Published Sessions", llms_txt)
+
             for page in pages:
                 with self.subTest(page=page.relative_to(out).as_posix()):
                     content = page.read_text(encoding="utf-8")
                     self.assertIn("<title>", content)
                     self.assertIn('<meta name="description"', content)
+                    self.assertIn('<meta name="theme-color"', content)
                     self.assertIn('<link rel="canonical"', content)
                     self.assertIn('property="og:title"', content)
+                    self.assertIn('property="og:image:alt"', content)
                     self.assertIn('name="twitter:card"', content)
+                    self.assertIn('name="twitter:image:alt"', content)
                     match = re.search(
                         r'<script type="application/ld\+json">(.*?)</script>',
                         content,

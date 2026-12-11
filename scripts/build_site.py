@@ -718,6 +718,7 @@ def render_page_shell(
   <meta name="description" content="{html.escape(description, quote=True)}">
   <meta name="keywords" content="{html.escape(kw_str, quote=True)}">
   <meta name="author" content="python-to-ai contributors">
+  <meta name="theme-color" content="#0f172a">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="{html.escape(canonical_url, quote=True)}">
   <meta property="og:type" content="{html.escape(og_type, quote=True)}">
@@ -729,10 +730,12 @@ def render_page_shell(
   <meta property="og:image" content="{html.escape(image_url, quote=True)}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{html.escape(title, quote=True)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{html.escape(title, quote=True)}">
   <meta name="twitter:description" content="{html.escape(description, quote=True)}">
   <meta name="twitter:image" content="{html.escape(image_url, quote=True)}">
+  <meta name="twitter:image:alt" content="{html.escape(title, quote=True)}">
   <script type="application/ld+json">{ld_json}</script>
   {math_head}
   <style>{CSS_STYLES}</style>
@@ -756,7 +759,7 @@ def render_page_shell(
   <footer class="site-footer">
     <div class="container">
       <p><strong>python-to-ai</strong> &middot; Open-source 54-week Python, Machine Learning, Deep Learning, Computer Vision, NLP, Generative AI &amp; LLM curriculum (MIT License).</p>
-      <p><a href="{REPO_URL}">GitHub Repository</a> &middot; <a href="{prefix}sitemap.xml">Sitemap</a> &middot; <a href="{prefix}robots.txt">robots.txt</a></p>
+      <p><a href="{REPO_URL}">GitHub Repository</a> &middot; <a href="{prefix}sitemap.xml">Sitemap</a> &middot; <a href="{prefix}robots.txt">robots.txt</a> &middot; <a href="{prefix}llms.txt">llms.txt</a></p>
     </div>
   </footer>
   {extra_scripts}
@@ -1036,6 +1039,7 @@ def build_session_page(
                 "datePublished": sess.schedule_date,
                 "inLanguage": "en",
                 "url": canonical,
+                "image": f"{SITE_URL}/assets/social-preview.png",
                 "keywords": sess.topics,
                 "author": {"@type": "Organization", "name": "python-to-ai contributors"},
                 "isPartOf": {"@type": "Course", "name": f"Module {mod.number}: {mod.title}"},
@@ -1114,6 +1118,39 @@ def write_sitemap(output_dir: Path, urls: list[tuple[str, str, str, str]]) -> No
     tree = ET.ElementTree(urlset)
     ET.indent(tree, space="  ")
     tree.write(output_dir / "sitemap.xml", encoding="utf-8", xml_declaration=True)
+
+
+def write_llms_txt(
+    output_dir: Path, modules: list[ModuleInfo], sessions: list[SessionInfo]
+) -> None:
+    """Write an llms.txt index for AI search and LLM crawler discoverability."""
+    lines = [
+        "# python-to-ai",
+        "",
+        (
+            "> Open-source 54-week curriculum from Python fundamentals and mathematics "
+            "for machine learning to deep learning, computer vision, NLP, generative AI, "
+            "and large language models."
+        ),
+        "",
+        "## Guides",
+        "",
+        f"- [Environment Setup]({SITE_URL}/guides/setup/): Python, virtual environment, JupyterLab, and PyTorch GPU setup.",
+        f"- [Study Guide]({SITE_URL}/guides/study-guide/): Weekly study rhythm, notebook standards, and project rubric.",
+        "",
+        "## Modules",
+        "",
+    ]
+    for mod in modules:
+        lines.append(
+            f"- [Module {mod.number}: {mod.title}]({SITE_URL}/modules/{mod.slug}/): {mod.overview}"
+        )
+    lines.extend(["", "## Published Sessions", ""])
+    for sess in sessions:
+        lines.append(
+            f"- [{sess.schedule_date} · {sess.title}]({SITE_URL}/sessions/{sess.module_slug}/{sess.slug}/): {sess.overview}"
+        )
+    (output_dir / "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def build_site(root: Path, output_dir: Path) -> list[Path]:
@@ -1219,6 +1256,7 @@ def build_site(root: Path, output_dir: Path) -> list[Path]:
         sitemap_entries.append((f"{SITE_URL}/guides/{slug}/", today_iso, "monthly", "0.6"))
 
     write_sitemap(output_dir, sitemap_entries)
+    write_llms_txt(output_dir, modules, sessions)
     (output_dir / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n",
         encoding="utf-8",
