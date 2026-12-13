@@ -56,6 +56,7 @@ By the end of this module, you should be able to:
 | 2026-11-22 | Array 1D Using Numpy | [Study guide and notebooks](2026-11-22-array-1d-using-numpy/) |
 | 2026-11-23 | Linear Regression (L1, L2, and Huber losses - level 1) | [Study guide and notebooks](2026-11-23-linear-regression-l1-l2-and-huber-losses-level-1/) |
 | 2026-11-24 | Image Augmentation | [Study guide and notebooks](2026-11-24-image-augmentation/) |
+| 2026-11-25 | Linear Regression (L1, L2, and Huber losses - level 2) | [Study guide and notebooks](2026-11-25-linear-regression-l1-l2-and-huber-losses-level-2/) |
 | 2026-11-26 | Database - SQL (3) | [Study guide and notebooks](2026-11-26-database-sql-3/) |
 | 2026-11-27 | Linear Regression Practice Lab | [Study guide and notebooks](2026-11-27-linear-regression-practice-lab/) |
 | 2026-11-28 | Array 2D and 3D Using Numpy | [Study guide and notebooks](2026-11-28-array-2d-and-3d-using-numpy/) |
@@ -70,6 +71,7 @@ By the end of this module, you should be able to:
 | 2026-12-07 | Cosine similarity and Decomposition | [Study guide and notebooks](2026-12-07-cosine-similarity-and-decomposition/) |
 | 2026-12-08 | Database - NoSQL (2) | [Study guide and notebooks](2026-12-08-database-nosql-2/) |
 | 2026-12-09 | Cosine Similarity, Background Subtraction, and K-Fold CV Practice Lab | [Study guide and notebooks](2026-12-09-cosine-similarity-background-subtraction-and-k-fold-cv-practice-lab/) |
+| 2026-12-10 | Diamond Price Forecasting | [Study guide and notebooks](2026-12-10-diamond-price-forecasting/) |
 | 2026-12-12 | Vision Transformer | [Study guide and notebooks](2026-12-12-vision-transformer/) |
 
 ## Milestone Project: Math-for-ML Toolkit
