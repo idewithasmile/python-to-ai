@@ -73,6 +73,7 @@ By the end of this module, you should be able to:
 | 2026-12-09 | Cosine Similarity, Background Subtraction, and K-Fold CV Practice Lab | [Study guide and notebooks](2026-12-09-cosine-similarity-background-subtraction-and-k-fold-cv-practice-lab/) |
 | 2026-12-10 | Diamond Price Forecasting | [Study guide and notebooks](2026-12-10-diamond-price-forecasting/) |
 | 2026-12-12 | Vision Transformer | [Study guide and notebooks](2026-12-12-vision-transformer/) |
+| 2026-12-14 | SQL for Big Data | [Study guide and notebooks](2026-12-14-sql-for-big-data/) |
 
 ## Milestone Project: Math-for-ML Toolkit
 
