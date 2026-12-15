@@ -74,6 +74,7 @@ By the end of this module, you should be able to:
 | 2026-12-10 | Diamond Price Forecasting | [Study guide and notebooks](2026-12-10-diamond-price-forecasting/) |
 | 2026-12-12 | Vision Transformer | [Study guide and notebooks](2026-12-12-vision-transformer/) |
 | 2026-12-14 | SQL for Big Data | [Study guide and notebooks](2026-12-14-sql-for-big-data/) |
+| 2026-12-15 | SVD and its Applications | [Study guide and notebooks](2026-12-15-svd-and-its-applications/) |
 
 ## Milestone Project: Math-for-ML Toolkit
 
