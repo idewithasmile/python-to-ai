@@ -185,6 +185,8 @@ The dates below are review checkpoints, not a race. If a week slips, use the nex
 
 - [x] **2026-12-15 · SVD and its Applications** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-15-svd-and-its-applications/)
 
+- [x] **2026-12-16 · Tabular Data Project: Sales Prediction (Linear and non-linear Regressions)** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-16-tabular-data-project-sales-prediction-linear-and-non-linear-regressions/)
+
 - [ ] **Module complete** — all weekly labs and the milestone are finished.
 - [ ] **Week 05** · Nov 30–Dec 6, 2026 — NumPy arrays, broadcasting, vectorization, and numerical stability. *Output:* NumPy warm-up.
 - [ ] **Week 06** · Dec 7–13, 2026 — Derivatives, gradients, the chain rule, and gradient descent from scratch. *Output:* optimization notebook.
