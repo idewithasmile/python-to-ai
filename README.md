@@ -187,6 +187,8 @@ The dates below are review checkpoints, not a race. If a week slips, use the nex
 
 - [x] **2026-12-16 · Tabular Data Project: Sales Prediction (Linear and non-linear Regressions)** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-16-tabular-data-project-sales-prediction-linear-and-non-linear-regressions/)
 
+- [x] **2026-12-17 · Text Project: Text Retrieval (using Pretrained Embedding)** — [study guide and notebooks](02-calculus-and-linear-algebra/2026-12-17-text-project-text-retrieval-using-pretrained-embedding/)
+
 - [ ] **Module complete** — all weekly labs and the milestone are finished.
 - [ ] **Week 05** · Nov 30–Dec 6, 2026 — NumPy arrays, broadcasting, vectorization, and numerical stability. *Output:* NumPy warm-up.
 - [ ] **Week 06** · Dec 7–13, 2026 — Derivatives, gradients, the chain rule, and gradient descent from scratch. *Output:* optimization notebook.

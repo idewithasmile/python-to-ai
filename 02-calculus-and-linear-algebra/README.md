@@ -76,6 +76,7 @@ By the end of this module, you should be able to:
 | 2026-12-14 | SQL for Big Data | [Study guide and notebooks](2026-12-14-sql-for-big-data/) |
 | 2026-12-15 | SVD and its Applications | [Study guide and notebooks](2026-12-15-svd-and-its-applications/) |
 | 2026-12-16 | Tabular Data Project: Sales Prediction (Linear and non-linear Regressions) | [Study guide and notebooks](2026-12-16-tabular-data-project-sales-prediction-linear-and-non-linear-regressions/) |
+| 2026-12-17 | Text Project: Text Retrieval (using Pretrained Embedding) | [Study guide and notebooks](2026-12-17-text-project-text-retrieval-using-pretrained-embedding/) |
 
 ## Milestone Project: Math-for-ML Toolkit
 
