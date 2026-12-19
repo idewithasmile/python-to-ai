@@ -209,6 +209,10 @@ The dates below are review checkpoints, not a race. If a week slips, use the nex
 
 **Weeks 12–17 · January 18–February 28, 2027 · Milestone: Statistical Analysis Report**
 
+**Published sessions**
+
+- [x] **2026-12-19 · Probability** — [study guide and notebooks](03-probability-and-statistics/2026-12-19-probability/)
+
 - [ ] **Module complete** — all weekly labs and the milestone are finished.
 - [ ] **Week 12** · Jan 18–24, 2027 — Probability axioms, conditional probability, Bayes' theorem, and distributions. *Output:* probability lab.
 - [ ] **Week 13** · Jan 25–31, 2027 — Random variables, expectation, variance, covariance, and sampling. *Output:* distribution and sampling notebook.

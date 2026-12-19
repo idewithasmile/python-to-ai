@@ -2,7 +2,7 @@
 
 [Back to the master roadmap](../README.md) · [Environment setup](../docs/setup.md)
 
-**Weeks 12–17 · January 18–February 28, 2027 · Status: Planned**
+**Weeks 12–17 · January 18–February 28, 2027 · Status: In progress**
 
 **Topics:** `probability` · `statistics` · `bayes-theorem` · `hypothesis-testing` · `ab-testing` · `naive-bayes` · `monte-carlo` · `exploratory-data-analysis`
 
@@ -34,6 +34,12 @@ By the end of this module, you should be able to:
 | 15 | Feb 8–14, 2027 | Naive Bayes, generative versus discriminative models, and text baselines | Naive Bayes classifier |
 | 16 | Feb 15–21, 2027 | Monte Carlo, bootstrap, genetic algorithms, and exploratory data analysis | Simulation and EDA notebook |
 | 17 | Feb 22–28, 2027 | Integration of inference, visualization, and baselines | Statistical Analysis Report milestone |
+
+## Published Sessions
+
+| Date | Topic | Materials |
+| :--- | :--- | :--- |
+| 2026-12-19 | Probability | [Study guide and notebooks](2026-12-19-probability/) |
 
 ## Milestone Project: Statistical Analysis Report
 
