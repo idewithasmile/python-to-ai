@@ -213,6 +213,8 @@ The dates below are review checkpoints, not a race. If a week slips, use the nex
 
 - [x] **2026-12-19 · Probability** — [study guide and notebooks](03-probability-and-statistics/2026-12-19-probability/)
 
+- [x] **2026-12-20 · Basic Probability, Histogram and Image enhancement** — [study guide and notebooks](03-probability-and-statistics/2026-12-20-basic-probability-histogram-and-image-enhancement/)
+
 - [ ] **Module complete** — all weekly labs and the milestone are finished.
 - [ ] **Week 12** · Jan 18–24, 2027 — Probability axioms, conditional probability, Bayes' theorem, and distributions. *Output:* probability lab.
 - [ ] **Week 13** · Jan 25–31, 2027 — Random variables, expectation, variance, covariance, and sampling. *Output:* distribution and sampling notebook.

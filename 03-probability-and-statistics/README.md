@@ -40,6 +40,7 @@ By the end of this module, you should be able to:
 | Date | Topic | Materials |
 | :--- | :--- | :--- |
 | 2026-12-19 | Probability | [Study guide and notebooks](2026-12-19-probability/) |
+| 2026-12-20 | Basic Probability, Histogram and Image enhancement | [Study guide and notebooks](2026-12-20-basic-probability-histogram-and-image-enhancement/) |
 
 ## Milestone Project: Statistical Analysis Report
 
