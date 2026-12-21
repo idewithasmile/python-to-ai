@@ -41,6 +41,7 @@ By the end of this module, you should be able to:
 | :--- | :--- | :--- |
 | 2026-12-19 | Probability | [Study guide and notebooks](2026-12-19-probability/) |
 | 2026-12-20 | Basic Probability, Histogram and Image enhancement | [Study guide and notebooks](2026-12-20-basic-probability-histogram-and-image-enhancement/) |
+| 2026-12-21 | Tricks to Improve Performance | [Study guide and notebooks](2026-12-21-tricks-to-improve-performance/) |
 
 ## Milestone Project: Statistical Analysis Report
 
