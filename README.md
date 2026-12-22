@@ -217,6 +217,8 @@ The dates below are review checkpoints, not a race. If a week slips, use the nex
 
 - [x] **2026-12-21 · Tricks to Improve Performance** — [study guide and notebooks](03-probability-and-statistics/2026-12-21-tricks-to-improve-performance/)
 
+- [x] **2026-12-22 · Naive Bayes Classifier (Classification)** — [study guide and notebooks](03-probability-and-statistics/2026-12-22-naive-bayes-classifier-classification/)
+
 - [ ] **Module complete** — all weekly labs and the milestone are finished.
 - [ ] **Week 12** · Jan 18–24, 2027 — Probability axioms, conditional probability, Bayes' theorem, and distributions. *Output:* probability lab.
 - [ ] **Week 13** · Jan 25–31, 2027 — Random variables, expectation, variance, covariance, and sampling. *Output:* distribution and sampling notebook.
