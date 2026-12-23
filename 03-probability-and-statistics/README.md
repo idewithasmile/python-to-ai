@@ -43,6 +43,7 @@ By the end of this module, you should be able to:
 | 2026-12-20 | Basic Probability, Histogram and Image enhancement | [Study guide and notebooks](2026-12-20-basic-probability-histogram-and-image-enhancement/) |
 | 2026-12-21 | Tricks to Improve Performance | [Study guide and notebooks](2026-12-21-tricks-to-improve-performance/) |
 | 2026-12-22 | Naive Bayes Classifier (Classification) | [Study guide and notebooks](2026-12-22-naive-bayes-classifier-classification/) |
+| 2026-12-23 | Naive Bayes Classifiers Practice Lab | [Study guide and notebooks](2026-12-23-naive-bayes-classifiers-practice-lab/) |
 
 ## Milestone Project: Statistical Analysis Report
 
