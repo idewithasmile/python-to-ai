@@ -44,6 +44,7 @@ By the end of this module, you should be able to:
 | 2026-12-21 | Tricks to Improve Performance | [Study guide and notebooks](2026-12-21-tricks-to-improve-performance/) |
 | 2026-12-22 | Naive Bayes Classifier (Classification) | [Study guide and notebooks](2026-12-22-naive-bayes-classifier-classification/) |
 | 2026-12-23 | Naive Bayes Classifiers Practice Lab | [Study guide and notebooks](2026-12-23-naive-bayes-classifiers-practice-lab/) |
+| 2026-12-24 | Statistics | [Study guide and notebooks](2026-12-24-statistics/) |
 
 ## Milestone Project: Statistical Analysis Report
 
