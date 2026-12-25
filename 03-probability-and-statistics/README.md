@@ -45,6 +45,7 @@ By the end of this module, you should be able to:
 | 2026-12-22 | Naive Bayes Classifier (Classification) | [Study guide and notebooks](2026-12-22-naive-bayes-classifier-classification/) |
 | 2026-12-23 | Naive Bayes Classifiers Practice Lab | [Study guide and notebooks](2026-12-23-naive-bayes-classifiers-practice-lab/) |
 | 2026-12-24 | Statistics | [Study guide and notebooks](2026-12-24-statistics/) |
+| 2026-12-25 | Basic Statistics and Correlation Coefficient (Basic Tracking) | [Study guide and notebooks](2026-12-25-basic-statistics-and-correlation-coefficient-basic-tracking/) |
 
 ## Milestone Project: Statistical Analysis Report
 
