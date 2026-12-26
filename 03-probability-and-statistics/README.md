@@ -46,6 +46,7 @@ By the end of this module, you should be able to:
 | 2026-12-23 | Naive Bayes Classifiers Practice Lab | [Study guide and notebooks](2026-12-23-naive-bayes-classifiers-practice-lab/) |
 | 2026-12-24 | Statistics | [Study guide and notebooks](2026-12-24-statistics/) |
 | 2026-12-25 | Basic Statistics and Correlation Coefficient (Basic Tracking) | [Study guide and notebooks](2026-12-25-basic-statistics-and-correlation-coefficient-basic-tracking/) |
+| 2026-12-26 | HCM AI Challenge | [Study guide and notebooks](2026-12-26-hcm-ai-challenge/) |
 
 ## Milestone Project: Statistical Analysis Report
 
