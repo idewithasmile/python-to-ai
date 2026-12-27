@@ -227,6 +227,8 @@ The dates below are review checkpoints, not a race. If a week slips, use the nex
 
 - [x] **2026-12-26 · HCM AI Challenge** — [study guide and notebooks](03-probability-and-statistics/2026-12-26-hcm-ai-challenge/)
 
+- [x] **2026-12-27 · Template Matching (Cosine Similarity vs. Correlation Coefficient)** — [study guide and notebooks](03-probability-and-statistics/2026-12-27-template-matching-cosine-similarity-vs-correlation-coefficient/)
+
 - [ ] **Module complete** — all weekly labs and the milestone are finished.
 - [ ] **Week 12** · Jan 18–24, 2027 — Probability axioms, conditional probability, Bayes' theorem, and distributions. *Output:* probability lab.
 - [ ] **Week 13** · Jan 25–31, 2027 — Random variables, expectation, variance, covariance, and sampling. *Output:* distribution and sampling notebook.
