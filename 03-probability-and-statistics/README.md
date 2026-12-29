@@ -49,6 +49,7 @@ By the end of this module, you should be able to:
 | 2026-12-26 | HCM AI Challenge | [Study guide and notebooks](2026-12-26-hcm-ai-challenge/) |
 | 2026-12-27 | Template Matching (Cosine Similarity vs. Correlation Coefficient) | [Study guide and notebooks](2026-12-27-template-matching-cosine-similarity-vs-correlation-coefficient/) |
 | 2026-12-28 | Introduction, Preprocessing | [Study guide and notebooks](2026-12-28-introduction-preprocessing/) |
+| 2026-12-29 | Statistics, Correlation, and Stereo Matching Practice Lab | [Study guide and notebooks](2026-12-29-statistics-correlation-and-stereo-matching-practice-lab/) |
 
 ## Milestone Project: Statistical Analysis Report
 
